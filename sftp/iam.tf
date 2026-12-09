@@ -105,7 +105,11 @@ data "aws_iam_policy_document" "transfer_server_to_cloudwatch_assume_policy" {
       "logs:PutLogEvents",
     ]
 
-    resources = ["*"]
+    # The transfer server logs through logging_role to /aws/transfer/<server-id>.
+    resources = [
+      "arn:aws:logs:*:*:log-group:/aws/transfer/*",
+      "arn:aws:logs:*:*:log-group:/aws/transfer/*:log-stream:*",
+    ]
   }
 }
 

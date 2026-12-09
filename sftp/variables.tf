@@ -19,9 +19,9 @@ variable "transfer_server_s3_bucket_name" {
 }
 
 variable "transfer_server_target_bucket_storage_class" {
-  type = string
+  type        = string
   description = "The S3 storage class to create the bucket in. Defaults to STANDARD"
-  default = "STANDARD"
+  default     = "STANDARD"
 }
 
 variable "transfer_server_readonly_users" {
@@ -42,16 +42,16 @@ variable "transfer_server_write_users" {
 }
 
 variable "transfer_server_vpc_id" {
-  type    = string
+  type        = string
   description = "The Id of the transfer server's VPC"
 }
 
 variable "sftp_account_assume_role" {
   description = "The ARN of the role to assume to install the SFTP server"
-  type = string
+  type        = string
 }
 
 variable "target_storage_assume_role" {
   description = "The ARN of the role to assume"
-  type = string
+  type        = string
 }
