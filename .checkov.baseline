@@ -1,0 +1,33 @@
+{
+    "failed_checks": [
+        {
+            "file": "/sftp/sftp.tf",
+            "findings": [
+                {
+                    "resource": "module.sftp.aws_s3_bucket.transfer_server_bucket",
+                    "check_ids": [
+                        "CKV_AWS_145",
+                        "CKV_AWS_18",
+                        "CKV_AWS_19"
+                    ]
+                },
+                {
+                    "resource": "module.sftp.aws_s3_bucket.target_storage_bucket",
+                    "check_ids": [
+                        "CKV_AWS_144",
+                        "CKV_AWS_145",
+                        "CKV_AWS_18",
+                        "CKV_AWS_19"
+                    ]
+                },
+                {
+                    "resource": "module.sftp.aws_security_group.sftp_sg",
+                    "check_ids": [
+                        "CKV_AWS_23",
+                        "CKV_AWS_24"
+                    ]
+                }
+            ]
+        }
+    ]
+}
